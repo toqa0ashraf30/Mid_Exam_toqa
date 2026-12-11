@@ -1,3 +1,26 @@
 <resources>
     <string name="app_name">Mid_Exam_toqa</string>
+    <string name="text1.0">Deep Field Stellar Deaths</string>
+    <string name="text1.1">Smacs Carin(2021)</string>
+    <string name="text2.0">Hubble Ngc Flat Final </string>
+    <string name="text2.1">Sonay Billan(2019)</string>
+    <string name="text3_0">Cosmic Cliffs Nebula</string>
+    <string name="text3_1">James Webb Team (2022)</string>
+    <string name="text4_0">Pillars of Creation</string>
+    <string name="text4_1">Hubble Heritage (2014)</string>
+    <string name="text5_0">Sombrero Galaxy</string>
+    <string name="text5_1">Spitzer and Hubble (2011)</string>
+    <string name="text6_0">Crab Nebula Remnant</string>
+    <string name="text6_1">Chandra Observatory (2017)</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_pre">previous</string>
+    <string name="text1">https://i.pinimg.com/736x/34/2c/8f/342c8fd0ece2f114014249aef162a172.jpg</string>
+    <string name="text2">https://i.pinimg.com/736x/34/2c/8f/342c8fd0ece2f114014249aef162a172.jpg</string>
+    <string name="text3">https://i.pinimg.com/736x/34/2c/8f/342c8fd0ece2f114014249aef162a172.jpg</string>
+    <string name="text4">https://i.pinimg.com/736x/34/2c/8f/342c8fd0ece2f114014249aef162a172.jpg</string>
+    <string name="text5">https://i.pinimg.com/736x/34/2c/8f/342c8fd0ece2f114014249aef162a172.jpg</string>
+    <string name="text6">https://i.pinimg.com/736x/34/2c/8f/342c8fd0ece2f114014249aef162a172.jpg</string>
+
+
+
 </resources>
